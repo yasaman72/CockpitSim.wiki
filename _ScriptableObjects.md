@@ -1,0 +1,1 @@
+this page describes the usage of scriptable objects
